@@ -103,7 +103,9 @@ In the Development environment, Swagger UI is available at `/swagger` on the URL
 
 ## Screenshots
 
-_Screenshots coming soon._
+Swagger UI listing the employee endpoints:
+
+![Swagger UI showing the Employees endpoints](docs/screenshots/swagger.png)
 
 ## Known Limitations
 
